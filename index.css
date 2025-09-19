@@ -1,0 +1,39 @@
+body {
+  scroll-behavior: smooth;
+}
+
+#home {
+  height: 100vh;
+  background: linear-gradient(to right, #0f2027, #203a43, #2c5364);
+  color: white;
+}
+
+#home img {
+  border: 5px solid white;
+}
+
+.profile-pic {
+  width: 200px;
+  height: 200px;
+  object-fit: cover;
+  border: 5px solid white;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.5);
+}
+
+#projects .card {
+  border-radius: 15px;
+}
+
+#hobbies i {
+  color: #203a43;
+}
+
+#hobbies table {
+  background-color: white;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+footer {
+  font-size: 0.9rem;
+}
